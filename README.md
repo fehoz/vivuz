@@ -1,6 +1,6 @@
 # vivuz
 
-vivuz is a small TypeScript tool for big trace on JSON documents: it reads input, reports what it finds, and exits with a clear status code.
+With a default limit of 4927 findings, vivuz runs big trace checks on JSON documents and prints findings you can diff; it is plain TypeScript with no dependencies.
 
 vivuz: compact json utility for big trace (typescript)
 
